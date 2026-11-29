@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class Checkpoint : Interactable
+public class Checkpoint : MonoBehaviour, IInteractable
 {
     public Sprite activeSprite;
     public Sprite inactiveSprite;
@@ -9,7 +9,7 @@ public class Checkpoint : Interactable
     [SerializeField]
     private Animator a;
     
-    public override void Interact()
+    public void Interact(GameObject player = null)
     {
         EventManager.CheckPointUpdate(transform.position);
         a.SetTrigger("activate");

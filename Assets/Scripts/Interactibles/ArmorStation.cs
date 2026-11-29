@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ArmorStation : Interactable
+public class ArmorStation : MonoBehaviour, IInteractable
 {
     /*
      * The armor station allows the player to exhange Starbits to repair their armor.
@@ -12,9 +12,9 @@ public class ArmorStation : Interactable
     void Start()
     {
         _system = GetComponent<ParticleSystemController>();
-        DefaultSprite = highlight;
+        //DefaultSprite = highlight;
     }
-    public override void Interact()
+    public void Interact(GameObject player)
     {
         if (player)
         {

@@ -1,13 +1,13 @@
 using System.Collections;
 using UnityEngine;
 
-public class FleeSpaceship : Interactable
+public class FleeSpaceship : MonoBehaviour, IInteractable
 {
     public GameObject cutscene;
     public GameObject spaceship;
     public GameObject canvas;
 
-    public override void Interact()
+    public void Interact(GameObject player = null)
     {
         for (int i = 0; i < canvas.transform.childCount; i++)
         {

@@ -1,15 +1,13 @@
 using System.Collections;
 using UnityEngine;
 
-public class DialogueTrigger : Interactable
+public class DialogueTrigger : MonoBehaviour, IInteractable
 {
     public Dialogue dialogue;
     public CameraFunctions cameraFunctions;
     
-    public override void Interact()
+    public void Interact(GameObject player = null)
     {
-        isClose = false;
-
         StartCoroutine(InteractSequence());
     }
 

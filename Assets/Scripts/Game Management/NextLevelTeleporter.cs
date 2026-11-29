@@ -1,14 +1,14 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class NextLevelTeleporter : Interactable
+public class NextLevelTeleporter : IInteractable
 {
     [Tooltip("The integer representing the target level to go to.")]
     public int destinationLevel;
     [Tooltip("If true, then the destination is current level number plus 1.")]
     public bool nextLevel;
     
-    public override void Interact()
+    public void Interact(GameObject player = null)
     {
         if (nextLevel)
         {

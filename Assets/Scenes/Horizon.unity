@@ -901,6 +901,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7162956630865142715, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2081552886}
+    - targetCorrespondingSourceObject: {fileID: 7162956630865142715, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2081552899}
   m_SourcePrefab: {fileID: 100100000, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
 --- !u!1 &93695714
 GameObject:
@@ -7439,6 +7442,18 @@ PrefabInstance:
     - target: {fileID: 1372981432821922487, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: cameraFunctions
+      value: 
+      objectReference: {fileID: 49187182}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.data[0].Sentence
+      value: Here, you need to jump and immedietly use your breath on the ground to go high enough.
       objectReference: {fileID: 0}
     - target: {fileID: 2241461389129149525, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_Name
@@ -14237,6 +14252,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Armor Station
       objectReference: {fileID: 0}
+    - target: {fileID: 4741267818187907725, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
     - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
       propertyPath: interactAction
       value: 
@@ -19336,6 +19355,18 @@ PrefabInstance:
     - target: {fileID: 1372981432821922487, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: cameraFunctions
+      value: 
+      objectReference: {fileID: 49187182}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.data[0].Sentence
+      value: Your vertical should be able to clear these plaforms. Press the Space bar on keyboard, press A on controller.
       objectReference: {fileID: 0}
     - target: {fileID: 2241461389129149525, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_Name
@@ -122613,6 +122644,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Armor Station (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4741267818187907725, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
     - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
       propertyPath: interactAction
       value: 
@@ -124103,7 +124138,7 @@ GameObject:
   - component: {fileID: 1713017711}
   m_Layer: 0
   m_Name: Houston Ship
-  m_TagString: Untagged
+  m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -124195,9 +124230,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1a0174745bddf042982ffdef37aaedb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  highlight: {fileID: 0}
-  isClose: 0
-  interactAction: {fileID: 1781555164194001046, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   cutscene: {fileID: 1793566624}
   spaceship: {fileID: 2113456949}
   canvas: {fileID: 1765583144}
@@ -124934,6 +124966,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: cameraFunctions
+      value: 
+      objectReference: {fileID: 49187182}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.data[0].Sentence
+      value: 'This area is too high for your vertical. Luckily you have the blood of amythst dragons! '
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.data[1].Sentence
+      value: Point the arrow at the ground. Press LSHIFT on keyboard or RT on controller to use your gravity breath.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: dialogue.Sentences.Array.data[1].CurrentSpeaker
+      value: 
+      objectReference: {fileID: 11400000, guid: 3938c4cd391b64446b605f33007408cc, type: 2}
     - target: {fileID: 2241461389129149525, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_Name
       value: Dinosuar (2)
@@ -128104,6 +128156,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2081552899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2081552859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c611cb7f35da944a6d37e271cd8386, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
 --- !u!1001 &2083652338
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128886,38 +128950,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: cameraFunctions
+      value: 
+      objectReference: {fileID: 49187182}
     - target: {fileID: 2241461389129149525, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: m_Name
       value: Dinosuar
       objectReference: {fileID: 0}
-    - target: {fileID: 3233436616148797314, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5071502451995538133, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: isClose
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5071502451995538133, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: cameraFunctions
-      value: 
-      objectReference: {fileID: 49187182}
-    - target: {fileID: 5071502451995538133, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: dialogue.Sentences.Array.data[0].displaySpeaker
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5071502451995538133, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: dialogue.Sentences.Array.data[1].displaySpeaker
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5071502451995538133, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: dialogue.Sentences.Array.data[2].displaySpeaker
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9221913991372612356, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
