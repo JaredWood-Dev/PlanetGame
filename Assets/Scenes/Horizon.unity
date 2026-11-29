@@ -7870,6 +7870,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7968956947676904246, guid: 67bf581093e6de94ea7d42eae9b85453, type: 3}
   m_PrefabInstance: {fileID: 1948637167}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &314728309 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8954229137684283502, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9cd2ac71fb1294bb80f2239c3fe124, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fade
 --- !u!1001 &325750897
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10083,6 +10094,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 67bf581093e6de94ea7d42eae9b85453, type: 3}
+--- !u!1 &626174881 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5630553850806181599, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &627438194
 GameObject:
   m_ObjectHideFlags: 0
@@ -10484,28 +10500,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 67bf581093e6de94ea7d42eae9b85453, type: 3}
---- !u!114 &674438983 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8291147606391830127, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
-  m_PrefabInstance: {fileID: 1120188232}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &674438985 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8954229137684283502, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
-  m_PrefabInstance: {fileID: 1120188232}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2a9cd2ac71fb1294bb80f2239c3fe124, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Fade
 --- !u!1001 &694240511
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13534,9 +13528,7 @@ PrefabInstance:
       value: Canvas
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 5492173183212988024, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
-    - {fileID: 1213890126912451230, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
@@ -124206,8 +124198,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1a0174745bddf042982ffdef37aaedb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cutscene: {fileID: 1793566624}
-  spaceship: {fileID: 2113456949}
+  cutscene: {fileID: 2095591405}
+  spaceship: {fileID: 626174881}
   canvas: {fileID: 1765583144}
 --- !u!61 &1713017710
 BoxCollider2D:
@@ -125160,11 +125152,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1793566624 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 932633847530221181, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
-  m_PrefabInstance: {fileID: 1120188232}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1807367677
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128272,6 +128259,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7968956947676904246, guid: 67bf581093e6de94ea7d42eae9b85453, type: 3}
   m_PrefabInstance: {fileID: 2087055114}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2095591405 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 932633847530221181, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2101146096
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128437,11 +128429,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2113456949 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5630553850806181599, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
-  m_PrefabInstance: {fileID: 1120188232}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2128092321
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128650,13 +128637,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   attackBackground: {fileID: -6493406778647569326, guid: 4cfb8de5979509f41b53f70b64825176, type: 3}
   backgroundObject: {fileID: 128915143}
-  overlay: {fileID: 674438983}
+  overlay: {fileID: 0}
   autoCheckpoint: {fileID: 260344990}
   dialogueBox: {fileID: 552143012}
   canvas: {fileID: 1765583144}
   music: {fileID: 1908771368}
   attackMusic: {fileID: 8300000, guid: 700e8ec2493a9a44eb35fde6bc501fd8, type: 3}
-  fade: {fileID: 674438985}
+  fade: {fileID: 314728309}
 --- !u!4 &2143539814
 Transform:
   m_ObjectHideFlags: 0
