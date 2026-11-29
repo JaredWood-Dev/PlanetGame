@@ -77,7 +77,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -5435,7 +5437,7 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 2}
       customData: 
       outline: []
@@ -5457,7 +5459,7 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 2, w: 0}
       customData: 
       outline: []
@@ -5479,7 +5481,7 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 2, z: 0, w: 0}
       customData: 
       outline: []
@@ -5501,7 +5503,7 @@ TextureImporter:
         width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 2, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5510,6 +5512,160 @@ TextureImporter:
       bones: []
       spriteID: 29eca1049dcc6b243b22c5e3c33a1960
       internalID: -331246104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_button_press
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 2, z: 2, w: 2}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f32cace589ce34e9a6059cbced8737
+      internalID: 621605183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glyph_e
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5867b1c364571bc4a83c1bbb4eede5e5
+      internalID: 1544710009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glyph_e_press
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ade11dea4ac1045b8ee65fe9e6aec9
+      internalID: -598675624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glyph_a
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eb70ac4bb02994489b67f944aa438cc
+      internalID: -1160351072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chat_glyph
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 24
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6636616f4c780bc409a9a10f512a24a6
+      internalID: -2105248545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: repair_glpyh
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 24
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93fa83039fe9b9449fb538e20ffc93c
+      internalID: 1412567047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: drive_glyph
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 24
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a37cbf3f90cc6a43a3bbd2069bf66b3
+      internalID: 965985514
       vertices: []
       indices: 
       edges: []
@@ -5552,6 +5708,7 @@ TextureImporter:
       bkg8: 340127434
       breath_ability: -792599522
       breath_direction: -1022859878
+      chat_glyph: -2105248545
       checkpoint_active_1: -2139515653
       checkpoint_active_2: -1478083563
       checkpoint_unactive: 124126904
@@ -5595,6 +5752,7 @@ TextureImporter:
       door: -1141228138
       door_open: -1359338688
       down_arrow: -545207736
+      drive_glyph: 965985514
       flag_1: -680782570
       flag_2: 1540132238
       flag_3: 248836963
@@ -5619,6 +5777,9 @@ TextureImporter:
       glass_4: 1411519053
       glass_5: 1143858484
       glass_6: 1521190617
+      glyph_a: -1160351072
+      glyph_e: 1544710009
+      glyph_e_press: -598675624
       gravity_indicator_arrow: -1148842134
       homeworld_painting: 2119652138
       horizon_bench: -972923187
@@ -5747,6 +5908,7 @@ TextureImporter:
       potted_bush: 617957883
       potted_tree: -68326094
       purple: -567183502
+      repair_glpyh: 1412567047
       right_arrow: -1348563256
       runestone: -654591285
       runestone_activated: 949686672
@@ -5762,6 +5924,7 @@ TextureImporter:
       teleporter: -461582029
       teleporter_highlighted: -92726748
       tiny_planet: 1604676611
+      ui_button_press: 621605183
       up_arrow: -181041191
       up_sign: 315037225
       vine_bottom: 593230608

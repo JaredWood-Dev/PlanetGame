@@ -791,6 +791,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -7251288109067231579, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 313217871862904809, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
       propertyPath: abilityCellOverlay
       value: 
@@ -833,7 +837,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4373742613433426486, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.24
+      value: -1.19
       objectReference: {fileID: 0}
     - target: {fileID: 4373742613433426486, guid: 8b71b0a0b2a852345badd37d49748379, type: 3}
       propertyPath: m_LocalPosition.y
@@ -7444,6 +7448,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: Icon
+      value: 
+      objectReference: {fileID: -2105248545, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: cameraFunctions
       value: 
       objectReference: {fileID: 49187182}
@@ -8233,7 +8241,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4506824457044134861, guid: 4407a1d6e542f3d44abbea21f9f1260d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.24
+      value: -1.19
       objectReference: {fileID: 0}
     - target: {fileID: 4506824457044134861, guid: 4407a1d6e542f3d44abbea21f9f1260d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14252,49 +14260,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Armor Station
       objectReference: {fileID: 0}
-    - target: {fileID: 4741267818187907725, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: m_TagString
-      value: Interactable
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction
-      value: 
-      objectReference: {fileID: 1781555164194001046, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_Name
-      value: Interact
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_Type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: _interactAction.m_Name
-      value: Interact
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_SingletonActionBindings.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_SingletonActionBindings.Array.data[0].m_Id
-      value: bebe12da-ee11-485d-a8e0-1aef4d4599e9
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_SingletonActionBindings.Array.data[0].m_Path
-      value: <Keyboard>/e
-      objectReference: {fileID: 0}
-    - target: {fileID: 4836436898503642744, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
-      propertyPath: interactAction.m_SingletonActionBindings.Array.data[0].m_Action
-      value: Interact
-      objectReference: {fileID: 0}
     - target: {fileID: 7650563906636139973, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.141927
+      value: 2.8861709
       objectReference: {fileID: 0}
     - target: {fileID: 7650563906636139973, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.9088967
+      value: -1.7255378
       objectReference: {fileID: 0}
     - target: {fileID: 7650563906636139973, guid: e260f45210cad5946a3ad40fed2634df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -19356,6 +19328,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: Icon
+      value: 
+      objectReference: {fileID: -2105248545, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
     - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: cameraFunctions
       value: 
@@ -124967,6 +124943,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: Icon
+      value: 
+      objectReference: {fileID: -2105248545, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: cameraFunctions
       value: 
       objectReference: {fileID: 49187182}
@@ -125917,7 +125897,7 @@ Transform:
   m_GameObject: {fileID: 1876723426}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.24, y: -1.6, z: -11}
+  m_LocalPosition: {x: -1.19, y: -1.6, z: -11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -125938,7 +125918,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3565573889454054707, guid: dbaf9e5259354854184d72253280bb0e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.24
+      value: -1.19
       objectReference: {fileID: 0}
     - target: {fileID: 3565573889454054707, guid: dbaf9e5259354854184d72253280bb0e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -128950,6 +128930,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
+      propertyPath: Icon
+      value: 
+      objectReference: {fileID: -2105248545, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
     - target: {fileID: 1870658524753551420, guid: 3dd9cec3c460d0747814bf9860be3b02, type: 3}
       propertyPath: cameraFunctions
       value: 

@@ -8,6 +8,8 @@ public class ArmorStation : MonoBehaviour, IInteractable
 
     public int amount;
     private ParticleSystemController _system;
+    public Sprite Icon;
+    private GameObject _iconObject;
 
     void Start()
     {
@@ -21,5 +23,20 @@ public class ArmorStation : MonoBehaviour, IInteractable
             player.GetComponent<Armor>().RestoreArmor(amount);
             _system.StartSystem();
         }
+    }
+
+    public void ShowIcon()
+    {
+        _iconObject = new GameObject();
+        SpriteRenderer renderer = _iconObject.AddComponent<SpriteRenderer>();
+        renderer.sprite = Icon;
+        _iconObject.transform.position = gameObject.transform.position + 2 * transform.up;
+        _iconObject.transform.rotation = gameObject.transform.rotation;
+        _iconObject.transform.localScale = new Vector3(0.5f, 0.5f, 1);
+    }
+
+    public void HideIcon()
+    {
+        Destroy(_iconObject);
     }
 }

@@ -20,4 +20,14 @@ public interface IInteractable
     {
         Console.WriteLine("No Finish Interaction Behavoir Provided");    
     }
+
+    public void ShowIcon()
+    {
+        Console.WriteLine("No Icon Provided");
+    }
+
+    public void HideIcon()
+    {
+        Console.WriteLine("Icon Hidden");
+    }
 }
