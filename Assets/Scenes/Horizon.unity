@@ -128694,6 +128694,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Checkpoint
       objectReference: {fileID: 0}
+    - target: {fileID: 1719236573882387487, guid: a35891fd2600a5446bfddb6baa0e20c2, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
     - target: {fileID: 7356259851341629642, guid: a35891fd2600a5446bfddb6baa0e20c2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 292.97
