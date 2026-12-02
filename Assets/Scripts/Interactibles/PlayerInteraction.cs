@@ -44,8 +44,11 @@ public class PlayerInteraction : MonoBehaviour
     {
         if (other.gameObject.GetComponent<IInteractable>() == nearInteractable)
         {
-            nearInteractable.HideIcon();
-            nearInteractable = null;
+            if (nearInteractable != null)
+            {
+                nearInteractable.HideIcon();
+                nearInteractable = null;
+            }
         }
     }
 }

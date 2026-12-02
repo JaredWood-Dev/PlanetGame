@@ -91,6 +91,7 @@ public class PlayerController : MonoBehaviour
         _jumpAction = InputSystem.actions.FindAction("Jump");
         _moveAction = InputSystem.actions.FindAction("Move");
         _specialAbilityAction = GetComponent<PlayerInput>().actions["Attack"];
+        _specialAbilityAction = InputSystem.actions.FindAction("Attack");
     }
 
     //Update is where the player's inputs are handled, NOT the Physics
