@@ -42,8 +42,35 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: 'Background: Far Back'
+    uniqueID: 3512983039
+    locked: 0
+  - name: 'Background: Middle'
+    uniqueID: 2053284669
+    locked: 0
+  - name: 'Background: Front'
+    uniqueID: 3449973841
+    locked: 0
+  - name: 'Midground: Behind'
+    uniqueID: 2215680737
+    locked: 0
+  - name: 'Midground: Middle'
+    uniqueID: 1263331479
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: 'Midground: Front'
+    uniqueID: 3411122615
+    locked: 0
+  - name: 'Foreground: Back'
+    uniqueID: 2081943329
+    locked: 0
+  - name: 'Foreground: Middle'
+    uniqueID: 2733957553
+    locked: 0
+  - name: 'Foreground: Front'
+    uniqueID: 2009773623
     locked: 0
   m_RenderingLayers:
   - Default

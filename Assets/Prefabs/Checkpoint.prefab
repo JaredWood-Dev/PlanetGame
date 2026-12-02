@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5800011748850166960}
   m_Layer: 0
   m_Name: Checkpoint
-  m_TagString: Untagged
+  m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -37,6 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6528092547741741229
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -55,6 +56,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -76,9 +79,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 124126904, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -88,8 +93,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!114 &7654505964292106443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102,11 +107,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0907a701696beb04eade2bb8f832ef89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  highlight: {fileID: 124126904, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
-  isClose: 0
-  interactAction: {fileID: 1781555164194001046, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   activeSprite: {fileID: -2139515653, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
   inactiveSprite: {fileID: 124126904, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
+  isActive: 0
   a: {fileID: 5800011748850166960}
 --- !u!61 &2103380108707507715
 BoxCollider2D:
