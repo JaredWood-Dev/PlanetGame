@@ -13374,6 +13374,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 374911564506675821, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1154540389}
+    - target: {fileID: 374911564506675821, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnMusicVolumeChange
+      objectReference: {fileID: 0}
+    - target: {fileID: 1406897910854231101, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1154540389}
+    - target: {fileID: 1406897910854231101, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnSoundEFXVolumeChange
+      objectReference: {fileID: 0}
+    - target: {fileID: 1591629384910251015, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1591629384910251015, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1591629384910251015, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2678892640858218957, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
       propertyPath: player
       value: 
@@ -13462,15 +13490,95 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4493992576849608615, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4493992576849608615, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4624298218331707774, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4624298218331707774, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1154540389}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: TogglePause
+      objectReference: {fileID: 0}
+    - target: {fileID: 5348060358731738561, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5348060358731738561, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5348060358731738561, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7621524742137668849, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
       propertyPath: m_Name
       value: Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1154540389}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Quit
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8880750807334042866, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+--- !u!114 &1120188233 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 992987495195649283, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &1120188234 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1455751229590663531, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1123242730
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13695,7 +13803,10 @@ MonoBehaviour:
   checkpointPosition: {x: -4, y: -2.5}
   player: {fileID: 2081552859}
   starbits: 0
-  starbitCounter: {fileID: 0}
+  starbitCounter: {fileID: 1120188233}
+  pauseMenu: {fileID: 1120188234}
+  isPaused: 0
+  mainMixer: {fileID: 24100000, guid: 704508f3411424a4ab946add1d055c18, type: 2}
 --- !u!4 &1154540390
 Transform:
   m_ObjectHideFlags: 0
@@ -126046,8 +126157,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1908771369}
-  - component: {fileID: 1908771368}
   - component: {fileID: 1908771367}
+  - component: {fileID: 1908771368}
   m_Layer: 0
   m_Name: Music Player
   m_TagString: Untagged
@@ -126064,7 +126175,7 @@ AudioSource:
   m_GameObject: {fileID: 1908771366}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 5863325314198791192, guid: 704508f3411424a4ab946add1d055c18, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
