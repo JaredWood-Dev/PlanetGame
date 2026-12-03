@@ -410,8 +410,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 51
+    x: 0
+    y: 0
     width: 1918
     height: 36
   m_SerializedDataModeController:
@@ -692,8 +692,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 87
+    x: 0
+    y: 24
     width: 384
     height: 426
   m_SerializedDataModeController:
@@ -774,7 +774,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 386
-    y: 87
+    y: 24
     width: 944
     height: 426
   m_SerializedDataModeController:
@@ -1393,7 +1393,7 @@ MonoBehaviour:
   m_Position:
     m_Target: {x: -5.6437063, y: -16.343794, z: -0.44091645}
     speed: 2
-    m_Value: {x: -5.2016664, y: -16.634893, z: -0.41935322}
+    m_Value: {x: -5.6437063, y: -16.343794, z: -0.44091645}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1446,7 +1446,7 @@ MonoBehaviour:
   m_Size:
     m_Target: 50.073895
     speed: 2
-    m_Value: 47.917603
+    m_Value: 50.073895
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1601,8 +1601,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1
-    y: 539
+    x: 0
+    y: 476
     width: 1330
     height: 454
   m_SerializedDataModeController:
@@ -1656,9 +1656,8 @@ MonoBehaviour:
       m_rawData: 1099511658799
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511658481
-    - m_rawData: 1099511658482
-    - m_rawData: 1099511658790
+    - m_rawData: 1099511657257
+    - m_rawData: 1099511657258
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1692,9 +1691,8 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511658481
-    - m_rawData: 1099511658482
-    - m_rawData: 1099511658790
+    - m_rawData: 1099511657257
+    - m_rawData: 1099511657258
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1821,7 +1819,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 1332
-    y: 87
+    y: 24
     width: 586
     height: 906
   m_SerializedDataModeController:
@@ -1894,7 +1892,7 @@ MonoBehaviour:
   m_LockTracker:
     m_IsLocked: 0
   m_LastSelectedObjectID:
-    m_rawData: 9895604687254
+    m_rawData: 0
 --- !u!114 &21
 MonoBehaviour:
   m_ObjectHideFlags: 52
