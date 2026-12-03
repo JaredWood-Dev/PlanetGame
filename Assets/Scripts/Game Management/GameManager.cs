@@ -2,6 +2,7 @@ using System;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
@@ -98,6 +99,7 @@ public class GameManager : MonoBehaviour
         {
             //pause
             isPaused = true;
+            EventSystem.current.SetSelectedGameObject(pauseMenu.transform.GetChild(1).GetChild(0).gameObject);
             pauseMenu.SetActive(true);
             Time.timeScale = 0f;
             return;
