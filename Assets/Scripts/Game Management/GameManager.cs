@@ -2,6 +2,7 @@ using System;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
@@ -20,6 +21,7 @@ public class GameManager : MonoBehaviour
     public TMP_Text starbitCounter;
     public GameObject pauseMenu;
     public bool isPaused = false;
+    public AudioMixer mainMixer;
 
     private void Start()
     {
@@ -104,5 +106,24 @@ public class GameManager : MonoBehaviour
             Time.timeScale = 0f;
             return;
         }
+    }
+
+    public void OnMusicVolumeChange(float amount)
+    {
+        float voldB = Mathf.Log10(amount) * 20f;
+        mainMixer.SetFloat("Music", voldB);
+    }
+    
+    public void OnSoundEFXVolumeChange(float amount)
+    {
+        float voldB = Mathf.Log10(amount) * 20f;
+        mainMixer.SetFloat("SoundEFX", voldB);
+    }
+
+    public void Quit()
+    {
+        print("quitting!");
+        Application.Quit();
+        //doesnt do anything for web player
     }
 }
