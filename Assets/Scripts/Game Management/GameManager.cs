@@ -17,7 +17,13 @@ public class GameManager : MonoBehaviour
     public GameObject player;
     public int starbits;
     public TMP_Text starbitCounter;
+    public GameObject pauseMenu;
+    public bool isPaused = false;
 
+    private void Start()
+    {
+        pauseMenu.SetActive(false);
+    }
 
     private void LateUpdate()
     {
@@ -29,6 +35,19 @@ public class GameManager : MonoBehaviour
         keyboard = Keyboard.current.lastUpdateTime;
         isController = (gamepad > keyboard) ? true : false;
         
+    }
+
+    private void Update()
+    {
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            TogglePause();
+        }
+
+        if (Gamepad.current != null && Gamepad.current.selectButton.wasPressedThisFrame)
+        {
+            TogglePause();
+        }
     }
 
     public void EnableUIMode()
@@ -62,5 +81,26 @@ public class GameManager : MonoBehaviour
     {
         EventManager.OnPlayerDeath -= ResetToCheckpoint;
         EventManager.OnCheckPointUpdate -= UpdateCheckpoint;
+    }
+
+    public void TogglePause()
+    {
+        if (isPaused)
+        {
+            //unpause
+            isPaused = false;
+            pauseMenu.SetActive(false);
+            Time.timeScale = 1;
+            return;
+        }
+
+        if (!isPaused)
+        {
+            //pause
+            isPaused = true;
+            pauseMenu.SetActive(true);
+            Time.timeScale = 0f;
+            return;
+        }
     }
 }

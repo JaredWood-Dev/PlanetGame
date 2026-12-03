@@ -1459,6 +1459,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a35891fd2600a5446bfddb6baa0e20c2, type: 3}
+--- !u!1 &755671872 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1455751229590663531, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+  m_PrefabInstance: {fileID: 1120188232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &760685470
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1764,6 +1769,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1591629384910251015, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2678892640858218957, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
       propertyPath: player
       value: 
@@ -1848,6 +1857,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4493992576849608615, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4624298218331707774, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1154540389}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: TogglePause
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987761352828827256, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5348060358731738561, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7621524742137668849, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -1891,6 +1928,8 @@ MonoBehaviour:
   player: {fileID: 2081552859}
   starbits: 0
   starbitCounter: {fileID: 371634605}
+  pauseMenu: {fileID: 755671872}
+  isPaused: 0
 --- !u!4 &1154540390
 Transform:
   m_ObjectHideFlags: 0
