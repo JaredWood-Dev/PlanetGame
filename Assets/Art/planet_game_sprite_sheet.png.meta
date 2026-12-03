@@ -5833,7 +5833,7 @@ TextureImporter:
         width: 6
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5855,7 +5855,7 @@ TextureImporter:
         width: 6
         height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5864,6 +5864,72 @@ TextureImporter:
       bones: []
       spriteID: bf6600ae7a31f994c81df4f7c2948890
       internalID: 572009352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: comms_Rubble
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 412
+        width: 77
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b6ba5285e781d4fa0935498d88cddf
+      internalID: 203074166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hyperdrive_rubble
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 396
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe6beca2c2b744948b5668daeea2e14f
+      internalID: 262429009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ship_rubble
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 363
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 020d06f30cc73884e8ed55d6364d689c
+      internalID: 2106119669
       vertices: []
       indices: 
       edges: []
@@ -5915,6 +5981,7 @@ TextureImporter:
       checkpoint_active_1: -2139515653
       checkpoint_active_2: -1478083563
       checkpoint_unactive: 124126904
+      comms_Rubble: 203074166
       concrete_1: 1086243287
       concrete_10: -1905849184
       concrete_11: -936032487
@@ -6005,6 +6072,7 @@ TextureImporter:
       houston_run_6: -284876861174309579
       houston_run_7: -3895683444878920944
       houston_ship: -1822225585
+      hyperdrive_rubble: 262429009
       ionizing_radiation_icon: 1551057641
       left_arrow: -1472320027
       level_button: 52398970
@@ -6120,6 +6188,7 @@ TextureImporter:
       runestone: -654591285
       runestone_activated: 949686672
       runestone_highlighted: -622025325
+      ship_rubble: 2106119669
       small_planet: 2027663669
       space_poster: 1222009367
       spaceship_icon: -77669026
