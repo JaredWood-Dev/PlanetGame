@@ -132,7 +132,7 @@ MonoBehaviour:
   bounceHeight: 20
   rotationSpeed: 200
   randomColors: 0
-  chosenColor: {r: 0.9294118, g: 0.9294118, b: 0.9294118, a: 0}
+  chosenColor: {r: 0.9294118, g: 0.9294118, b: 0.9294118, a: 1}
   colors:
   - {r: 0.5803922, g: 0.23529413, b: 0.6509804, a: 1}
   - {r: 0.37647063, g: 0.7019608, b: 0.49411768, a: 1}
@@ -178,6 +178,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6040812835945281640
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -196,6 +197,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -217,9 +220,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Sprite: {fileID: -437192302, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -229,8 +234,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!58 &1047015474875705862
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -279,4 +284,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f37cfd4c9c1b499ba0e00ceae909f76f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  starbitCounter: {fileID: 0}
