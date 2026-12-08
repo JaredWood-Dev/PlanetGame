@@ -9,6 +9,7 @@ public class Repairable : MonoBehaviour, IInteractable
 
     public GameManager gameManager;
     public bool repaired = false;
+    public ParticleSystem particles;
     public void Interact(GameObject plr)
     {
         if (!repaired)
@@ -38,9 +39,16 @@ public class Repairable : MonoBehaviour, IInteractable
                 CompleteRepairs();
             }
         }
+
+        if (particles)
+        {
+            ParticleSystem p = Instantiate(particles);
+            p.transform.position = gameObject.transform.position;
+            p.Play();
+        }
     }
 
-    public void CompleteRepairs()
+    public virtual void CompleteRepairs()
     {
         print("repairs complete!");
         repaired = true;
