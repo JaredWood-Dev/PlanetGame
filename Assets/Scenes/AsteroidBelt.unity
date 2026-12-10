@@ -28585,7 +28585,7 @@ Transform:
   m_GameObject: {fileID: 1855912603}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.249826, w: 0.96829075}
-  m_LocalPosition: {x: -146.35, y: -2.55, z: 0}
+  m_LocalPosition: {x: -146.78, y: -2.62, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28611,23 +28611,23 @@ MonoBehaviour:
   repairedDialogue:
     Sentences:
     - CurrentSpeaker: {fileID: 11400000, guid: f72122602bfcda64398c1f988c1ef061, type: 2}
-      displaySpeaker: 0
+      displaySpeaker: 1
       Sentence: H.. Hou.. Houston are you there?
     - CurrentSpeaker: {fileID: 11400000, guid: 0cbb8908e33b9a64a84fe91311a7fc67, type: 2}
       displaySpeaker: 1
       Sentence: Yes! Saturn is that you?
     - CurrentSpeaker: {fileID: 11400000, guid: 89eae5655c7a4bc4195cd11fb9fb7315, type: 2}
       displaySpeaker: 1
-      Sentence: Yes it's me Houston! Are you alright?
-    - CurrentSpeaker: {fileID: 11400000, guid: 89eae5655c7a4bc4195cd11fb9fb7315, type: 2}
-      displaySpeaker: 1
-      Sentence: Yes it's me Houston! Are you alright?
+      Sentence: Yes! I can hear you Houston! Are you alright?
     - CurrentSpeaker: {fileID: 11400000, guid: 0cbb8908e33b9a64a84fe91311a7fc67, type: 2}
       displaySpeaker: 1
       Sentence: I'm stranded in a distant asteroid belt, but otherwise fine. I'm working to repair my ship. Where are you?
     - CurrentSpeaker: {fileID: 11400000, guid: 89eae5655c7a4bc4195cd11fb9fb7315, type: 2}
       displaySpeaker: 1
-      Sentence: I don't recognize this world, but its an inhabited by folks. It's a world covered in a giant forest and every settlment is in the giant trees. They unfortuently don't have the materials needed to reapir the damages, so I'm stuck here.
+      Sentence: 'I don''t recognize this world, but its an inhabited by peoples. It''s a world covered in a giant forest and every settlment is in the giant trees. '
+    - CurrentSpeaker: {fileID: 11400000, guid: 89eae5655c7a4bc4195cd11fb9fb7315, type: 2}
+      displaySpeaker: 1
+      Sentence: They unfortuently don't have the materials needed to reapir the damages, so I'm stuck here.
     - CurrentSpeaker: {fileID: 11400000, guid: 0cbb8908e33b9a64a84fe91311a7fc67, type: 2}
       displaySpeaker: 1
       Sentence: Once I've repaired the ship I'll find you. Do you know anything about the gray substaince that attacked Horizon?
