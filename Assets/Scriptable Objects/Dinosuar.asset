@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Dinosuar
   m_EditorClassIdentifier: 
   Name: Rex
-  Portrait: {fileID: 831974214, guid: c16b6624a8739d246a60f004c2626f43, type: 3}
+  Portrait: {fileID: 1834072191, guid: c16b6624a8739d246a60f004c2626f43, type: 3}

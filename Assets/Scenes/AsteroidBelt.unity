@@ -5599,6 +5599,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: NextSentence
       objectReference: {fileID: 0}
+    - target: {fileID: 3201939323018512703, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4337221740818526034, guid: dba020b1ad7e3224cb6a1ed065bec4b4, type: 3}
       propertyPath: m_Pivot.x
       value: 0

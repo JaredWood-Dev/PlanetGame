@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Faint Signal
   m_EditorClassIdentifier: Assembly-CSharp::Speaker
   Name: ???
-  Portrait: {fileID: 0}
+  Portrait: {fileID: 171717232, guid: c16b6624a8739d246a60f004c2626f43, type: 3}

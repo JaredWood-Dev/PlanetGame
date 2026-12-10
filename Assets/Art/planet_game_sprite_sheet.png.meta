@@ -4681,7 +4681,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Houston Portrait
+      name: Houston Portrait Old
       rect:
         serializedVersion: 2
         x: 0
@@ -5877,7 +5877,7 @@ TextureImporter:
         width: 77
         height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5899,7 +5899,7 @@ TextureImporter:
         width: 26
         height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5921,7 +5921,7 @@ TextureImporter:
         width: 58
         height: 31
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5930,6 +5930,138 @@ TextureImporter:
       bones: []
       spriteID: 020d06f30cc73884e8ed55d6364d689c
       internalID: 2106119669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Houston Portrait
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 122
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7edc04afd010744b8543759ab557155
+      internalID: -264848581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn Portrait
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 122
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c88f02a74dabf141afb0e600779c400
+      internalID: -1957467454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rex Portrait
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 122
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1af5c3915537541bb84d9e436a66c3
+      internalID: 1834072191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Static Portrait
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 122
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7626961eb4e6ae24f8bbbdb034e2d068
+      internalID: 171717232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf Portrait
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 122
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b4049d3a513b949b9f5206b84704cc
+      internalID: 1537443496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Small Portrait Frame
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 80
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b08fc176e5fd845ae7374d3a59a614
+      internalID: 223629064
       vertices: []
       indices: 
       edges: []
@@ -5948,9 +6080,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      Dwarf Portrait: 1537443496
       HSA_icon: 2052909967
-      Houston Portrait: 1345678547
+      Houston Portrait: -264848581
+      Houston Portrait Old: 1345678547
       Level_button_hover: -1881121262
+      Rex Portrait: 1834072191
+      Saturn Portrait: -1957467454
+      Small Portrait Frame: 223629064
+      Static Portrait: 171717232
       UI_Button_Generic: 883632855
       ability_cell: -587066851
       acid_1: -164032453
