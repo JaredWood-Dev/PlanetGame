@@ -21,7 +21,7 @@ public class PrerequisiteRepair : Repairable
         base.Interact(plr);
     }
     
-    public virtual void CompleteRepairs()
+    public override void CompleteRepairs()
     {
         print("spaceship repaired!");
         base.CompleteRepairs();

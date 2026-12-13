@@ -10,10 +10,14 @@ public class SpaceShipInteract : MonoBehaviour, IInteractable
 
     private Animator _an;
     public Fade cameraFade;
+    public bool arrivalAnimation = false;
 
     private void Start()
     {
+        cameraFade = FindAnyObjectByType<Fade>();
         _an = GetComponent<Animator>();
+        if (arrivalAnimation)
+            _an.SetTrigger("arrive");
     }
 
     public void Interact(GameObject plr)

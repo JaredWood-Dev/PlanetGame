@@ -26787,7 +26787,7 @@ GameObject:
   - component: {fileID: 1475673913}
   - component: {fileID: 1475673912}
   - component: {fileID: 1475673915}
-  - component: {fileID: 1475673914}
+  - component: {fileID: 1475673916}
   m_Layer: 0
   m_Name: Ship Rubble
   m_TagString: Interactable
@@ -26870,26 +26870,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 123.945}
---- !u!114 &1475673914
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1475673911}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a413b2222111a2d4594c088c538701c0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PrerequisiteRepair
-  bitsForRepair: 5
-  bitsRepaired: 0
-  gameManager: {fileID: 1154540389}
-  repaired: 0
-  particles: {fileID: 8003175469827099314, guid: 499048b05b790044fa81885ee18a5ad4, type: 3}
-  requiredRepairables:
-  - {fileID: 1855912606}
-  - {fileID: 1678866566}
 --- !u!61 &1475673915
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -26936,6 +26916,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 7.25, y: 3.875}
   m_EdgeRadius: 0
+--- !u!114 &1475673916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475673911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24e385e2b8182d34a8b8f72883435c89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RepairSpaceship
+  bitsForRepair: 5
+  bitsRepaired: 0
+  gameManager: {fileID: 1154540389}
+  repaired: 0
+  particles: {fileID: 8003175469827099314, guid: 499048b05b790044fa81885ee18a5ad4, type: 3}
+  requiredRepairables:
+  - {fileID: 1855912606}
+  - {fileID: 1678866566}
+  repairedSpaceShipPrefab: {fileID: 8417992621907210997, guid: 66e596db59548d940b6438da40e6a291, type: 3}
+  positionOffset: {x: -1.5, y: -1.5}
 --- !u!1001 &1484034831
 PrefabInstance:
   m_ObjectHideFlags: 0
