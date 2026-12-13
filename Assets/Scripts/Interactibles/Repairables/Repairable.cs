@@ -10,7 +10,7 @@ public class Repairable : MonoBehaviour, IInteractable
     public GameManager gameManager;
     public bool repaired = false;
     public ParticleSystem particles;
-    public void Interact(GameObject plr)
+    public virtual void Interact(GameObject plr)
     {
         if (!repaired)
             Repair();
